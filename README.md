@@ -1,2 +1,20 @@
-# EMETH
-Emeth is a chat-first assistant that reads a fake inbox, tracks bills, a calendar and reminders, and prepares actions for you. It is careful with money and private data: safe actions run straight away, and risky actions always wait for your Approve, Reject or Edit.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/bf906f97-603a-46f1-9b9e-49500b0bfd6a
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

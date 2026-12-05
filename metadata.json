@@ -1,0 +1,6 @@
+{
+  "name": "Emeth",
+  "description": "Emeth — personal AI chief of staff simulation with approval queue and audit log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
