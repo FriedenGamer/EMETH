@@ -43,7 +43,7 @@ chat message or fake email
    -> every step recorded in the Audit Log
 ```
 
-**Honest note:** Emeth does **not** call an AI model. The tool for each message is chosen by deterministic keyword and regular-expression matching, plus a small recursive-descent parser for calculations. This keeps the safety behavior predictable and easy to test. The guardrail layer is separate from the router, so a language model could be added later as a suggestion step without changing the safety rules.
+**Honest note:** Emeth does **not** call an AI model. The tool for each message is chosen by deterministic keyword and regular-expression matching in `src/engine/emethEngine.ts`, plus a small recursive-descent parser for calculations in `src/engine/mathParser.ts`. This keeps the safety behavior predictable and easy to test. The app state, interface and fake data live in separate files under `src/components` and `src/data`.
 
 ## Tech and libraries used
 
