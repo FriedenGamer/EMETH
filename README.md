@@ -38,12 +38,12 @@ Emeth is a chat-first assistant that reads a fake inbox, tracks bills, a calenda
 ```
 chat message or fake email
    -> intent router (keyword and regular-expression matching)
-   -> guardrails (allowed tool? valid arguments? risk level from code)
+   -> checks in the engine (allowed tool? valid arguments? risk level from code)
    -> SAFE: runs now        RISKY: Approval Queue -> Approve / Reject / Edit
    -> every step recorded in the Audit Log
 ```
 
-**Honest note:** Emeth does **not** call an AI model. The tool for each message is chosen by deterministic keyword and regular-expression matching in `src/engine/emethEngine.ts`, plus a small recursive-descent parser for calculations in `src/engine/mathParser.ts`. This keeps the safety behavior predictable and easy to test. The app state, interface and fake data live in separate files under `src/components` and `src/data`.
+**Honest note:** Emeth does **not** call an AI model. The tool for each message is chosen by deterministic keyword and regular-expression matching in `src/engine/emethEngine.ts`, plus a small recursive-descent parser for calculations in `src/engine/mathParser.ts`. This keeps the safety behavior predictable and easy to test. The interface is in src/components and the fake data is in src/data.
 
 ## Tech and libraries used
 
