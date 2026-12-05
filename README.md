@@ -64,7 +64,7 @@ No pre-trained model or external API is used at runtime. All data is synthetic.
    npm install
    npm run dev
    ```
-4. Open the address shown in the terminal (usually `http://localhost:5173`).
+4. Open the address shown in the terminal (usually `http://localhost:3000`).
 5. Click **Run demo**, or type a request such as `What do I need to do this week?`
 
 No `.env` file or API key is needed.
