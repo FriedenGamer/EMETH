@@ -84,7 +84,7 @@ We tested these scenarios by hand and recorded the results in the Audit Log:
 - Fill a form with a field that isn't on the template: refused
 - Fill a form with valid fields: queued for approval
 - Calculator and time: run immediately
-- Run demo twice: no duplicate items
+- Run demo twice while items are pending: no duplicate items
 
 ## Known limits
 
