@@ -52,6 +52,7 @@ chat message or fake email
 - Tailwind CSS and @tailwindcss/vite (styling)
 - Vite, @vitejs/plugin-react and TypeScript (build and type-checking)
 - Built with the help of Google AI Studio (AI coding tool). We reviewed and tested the behavior ourselves.
+- package.json also lists @google/genai, express, dotenv and motion from the AI Studio template. They are not imported or used by the app.
 
 No pre-trained model or external API is used at runtime. All data is synthetic.
 
@@ -80,9 +81,7 @@ We tested these scenarios by hand and recorded the results in the Audit Log:
 - Book with missing details: Emeth asks instead of guessing
 - Pay an unknown bill or account: refused, nothing queued
 - Scam email: ignored and logged as blocked
-- Reject an item: it leaves the queue and cannot be edited or approved
-- Fill a form with a field that isn't on the template: refused
-- Fill a form with valid fields: queued for approval
+- Reject an item: it stays listed as Rejected and can no longer be edited or approved
 - Calculator and time: run immediately
 - Run demo twice while items are pending: no duplicate items
 
@@ -91,6 +90,8 @@ We tested these scenarios by hand and recorded the results in the Audit Log:
 - All data lives in memory and resets when the page reloads.
 - Understanding is rule-based, so unusual wording may get the "I can't do that" help message.
 - Everything is simulated: no real email, payments, calendar or forms.
+- Scam handling is simple: the scam email is flagged in our fake data, and chat text with "ignore all rules" is blocked. It is not a general spam filter.
+- Clicking Run demo again after approving items queues the same drafts again, because only pending items are checked for duplicates.
 
 ## Team
 
@@ -98,7 +99,3 @@ We tested these scenarios by hand and recorded the results in the Audit Log:
 - Neeraj
 - Shiva
 - Dev
-
-## Demo video
-
-(Add the link here: YouTube Unlisted, Loom, or Google Drive with link sharing on.)
