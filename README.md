@@ -57,9 +57,9 @@ No pre-trained model or external API is used at runtime. All data is synthetic.
 
 ## Setup
 
-1. Install [Node.js](https://nodejs.org) (version 18 or newer).
-2. Download or clone this repository.
-3. In the project folder, run:
+1. Install [Node.js](https://nodejs.org). We tested with version 26.13.1. Use the latest LTS version or newer.
+2. Download or clone this repository. If you download the ZIP, open the folder that contains `package.json` (it may be inside a second folder).
+3. In that folder, run:
    ```
    npm install
    npm run dev
@@ -94,10 +94,10 @@ We tested these scenarios by hand and recorded the results in the Audit Log:
 
 ## Team
 
-- Sahasam Neeraj (team lead)
-- Lanja Manhith
-- Blade Shiva
-- Randa Dev
+- Manhith (Team Lead)
+- Neeraj
+- Shiva
+- Dev
 
 ## Demo video
 
